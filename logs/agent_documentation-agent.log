@@ -1,0 +1,1 @@
+✗ fallo: No se pudo parsear JSON/YAML. Muestra: [\n  {\n    "path": "README.md",\n    "content": "# Your Package Name Documentation\n## Installation\nTo install your package,\n1. Clone the repository:\n

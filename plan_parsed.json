@@ -1,0 +1,79 @@
+{
+  "objetivos": [
+    "Your Package Name"
+  ],
+  "tecnologías": [],
+  "componentes": [],
+  "requerimientos": [],
+  "plataforma": "",
+  "nombre": "",
+  "entrevista_respuestas": [
+    {
+      "pregunta": "obietivos,",
+      "respuesta": "hacer una extension de whatsapp para chrome"
+    },
+    {
+      "pregunta": "tecnologías,",
+      "respuesta": "whatsapp web"
+    },
+    {
+      "pregunta": "componentes,",
+      "respuesta": "sin respuesta"
+    },
+    {
+      "pregunta": "requerimientos,",
+      "respuesta": "definelos"
+    },
+    {
+      "pregunta": "nombre",
+      "respuesta": "whast aesterik"
+    },
+    {
+      "pregunta": "¿El proyecto requiere documentación?",
+      "respuesta": "no"
+    }
+  ],
+  "tipo_proyecto": "extension de chrome",
+  "usar_ia": false,
+  "stack_opciones": [
+    {
+      "nombre": "Stack Base",
+      "descripcion": "Implementación principal sugerida a partir del plan analizado.",
+      "backend": "python-cli",
+      "frontend": "",
+      "cuando_usarlo": "Cuando se necesita velocidad de entrega con Python.",
+      "pros": [
+        "Configuración simple"
+      ],
+      "contras": [
+        "Escala limitada"
+      ]
+    },
+    {
+      "nombre": "Stack Alternativo",
+      "descripcion": "Alternativa ligera basada en CLI para prototipos rápidos.",
+      "backend": "python-cli",
+      "frontend": "",
+      "cuando_usarlo": "Cuando el alcance inicial es un MVP sin UI web compleja.",
+      "pros": [
+        "Menos dependencias"
+      ],
+      "contras": [
+        "Sin interfaz gráfica"
+      ]
+    }
+  ],
+  "stack_seleccionado": {
+    "nombre": "Stack Alternativo",
+    "descripcion": "Alternativa ligera basada en CLI para prototipos rápidos.",
+    "backend": "python-cli",
+    "frontend": "",
+    "cuando_usarlo": "Cuando el alcance inicial es un MVP sin UI web compleja.",
+    "pros": [
+      "Menos dependencias"
+    ],
+    "contras": [
+      "Sin interfaz gráfica"
+    ]
+  }
+}

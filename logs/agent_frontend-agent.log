@@ -1,0 +1,1 @@
+✗ fallo: No se pudo parsear JSON/YAML. Muestra: [\n    {\n        "path": "src/app/api.js",\n        "content": "const axios = require('axios');\n\nfunction fetchData() {\n  axios.get('http:\n    },\n    {\n        "path": "src/app/main.py",\n        "content": "import flask\nfrom flask import Flask, jsonify\n\napp = Flask(__name__)\n\n@app.route('/data
